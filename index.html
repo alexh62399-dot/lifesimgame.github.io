@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <title> Life Sim</title>
+</head>
+<body>
+<h1>Life Sim</h1>
+<p>Name: <span id="name">Alex</span></p>
+<p>Age: <span id="Age">0</span></p>
+<p>Money: $<span id="money">1500</span></p>
+<button onclick="ageup()">ageup</button>
+
+<script>
+    let age = 0;
+    let money = 0;
+
+    function ageup() {age = age + 1;
+        if (age >=18) {money = money + 1000;
+        }
+        Document.getelementbyId("age").textcontent = age;
+        Document.getElementById("money").textcontent = money;
+
+    }
+</script>
+</body>
+</html>
