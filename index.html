@@ -8,18 +8,23 @@
 <p>Name: <span id="name">Alex</span></p>
 <p>Age: <span id="age">0</span></p>
 <p>Money: $<span id="money">0</span></p>
-<button onclick="ageup(1)">ageup</button>
+<button onclick="ageup(1)">Age Up</button>
 
 <script>
     let age = 0;
     let money = 0;
+    let health = 100;
 
     function ageup() {age = age + 1;
         if (age >=18) {money = money + 1000;
         }
+        if (age >= 30) {health = health - .5;
+        }
+        if (age >= 50) {health = health - 3;
+        }
         document.getElementById("age").textContent = age;
         document.getElementById("money").textContent = money;
-
+        document.getElementById("health").textContent = health; 
     }
 </script>
 </body>
